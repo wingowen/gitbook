@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>投研项目文档</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="description" content="AI Scout 投研系统文档 - 基于 AI 的投资研究分析系统">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify/lib/themes/vue.css">
+  <style>
+    :root {
+      --theme-color: #3F51B5;
+      --theme-color-dark: #303F9F;
+    }
+    .sidebar-nav a {
+      font-size: 14px;
+    }
+    .sidebar-nav ul li ul {
+      padding-left: 15px;
+    }
+    .markdown-section h1 {
+      font-size: 2rem;
+      border-bottom: 2px solid var(--theme-color);
+      padding-bottom: 0.3rem;
+    }
+    .markdown-section h2 {
+      font-size: 1.5rem;
+      border-left: 4px solid var(--theme-color);
+      padding-left: 10px;
+    }
+    .markdown-section h3 {
+      font-size: 1.25rem;
+    }
+    .markdown-section code {
+      background-color: #f8f8f8;
+      color: #e83e8c;
+    }
+    .markdown-section pre {
+      background-color: #2d2d2d;
+    }
+    .markdown-section pre code {
+      color: #ccc;
+    }
+    .sidebar-toggle {
+      background-color: rgba(255,255,255,0.9);
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script>
+    window.$docsify = {
+      name: '投研项目文档',
+      repo: '',
+      loadSidebar: true,
+      loadNavbar: true,
+      subMaxLevel: 3,
+      auto2top: true,
+      homepage: 'README.md',
+      search: {
+        placeholder: '搜索文档...',
+        noData: '找不到相关结果',
+        depth: 6
+      },
+      copyCode: {
+        buttonText: '复制',
+        errorText: '复制失败',
+        successText: '已复制'
+      },
+      pagination: {
+        previousText: '上一章',
+        nextText: '下一章',
+        crossChapter: true,
+        crossChapterText: true
+      },
+      plugins: [
+        function(hook, vm) {
+          hook.beforeEach(function (html) {
+            return html
+              + '\n\n----\n\n'
+              + '<div style="text-align: center; color: #999; font-size: 12px; margin-top: 20px;">'
+              + '最后更新时间: {docsify-updated}'
+              + '</div>'
+          })
+        }
+      ]
+    }
+  </script>
+  <!-- Docsify -->
+  <script src="//cdn.jsdelivr.net/npm/docsify/lib/docsify.min.js"></script>
+  <!-- 搜索插件 -->
+  <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/search.min.js"></script>
+  <!-- 代码复制插件 -->
+  <script src="//cdn.jsdelivr.net/npm/docsify-copy-code/dist/docsify-copy-code.min.js"></script>
+  <!-- 分页插件 -->
+  <script src="//cdn.jsdelivr.net/npm/docsify-pagination/dist/docsify-pagination.min.js"></script>
+  <!-- 代码高亮 -->
+  <script src="//cdn.jsdelivr.net/npm/prismjs/components/prism-bash.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/prismjs/components/prism-python.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/prismjs/components/prism-json.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/prismjs/components/prism-yaml.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/prismjs/components/prism-markdown.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/prismjs/components/prism-sql.min.js"></script>
+</body>
+</html>
